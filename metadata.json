@@ -1,0 +1,6 @@
+{
+  "name": "BioCatálisis HAP — Biodegradación Microbiana",
+  "description": "Aplicación educativa interactiva sobre biodegradación microbiana de hidrocarburos aromáticos policíclicos (HAP) y xenobióticos para Ingeniería en Alimentos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
